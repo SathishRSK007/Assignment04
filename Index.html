@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <div class="logo">MyPortfolio</div>
+    <nav class="nav" id="navMenu">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu-toggle" id="menuToggle">☰</button>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <img src="home.png" alt="Profile Photo" class="hero-img">
+    <div class="hero-text">
+      <h1>Hi, I'm Sathishkumar R</h1>
+      <p>Front-End Developer & Designer</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>I’m a passionate web developer with experience in creating clean, modern, and responsive websites using HTML, CSS, and JavaScript.</p>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="https://www.mayoornoida.net//public/admin/assets/images/blog/banner/desktop/1746619106-WhatsApp%20Image%202025-05-07%20at%2016.47.14.jpeg" alt="Project 1">
+        <h3>Sports</h3>
+        <p>A responsive e-commerce website built with HTML and  CSS.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://images.filmibeat.com/webp/img/popcorn/movie_lists/tom--jerry-noddy-shin-chan-and-more-top-cartoon-picks-on-ott-20240828154325-1538.jpg" alt="Project 2">
+        <h3>Animation</h3>
+        <p>Cartoon shows captivate audiences of all ages with their timeless blend of humor, adventure, and unforgettable characters. These animated stories not only entertain but also inspire and teach valuable lessons, making them cherished across generations.</p>
+      </div>
+      <div class="project-card">
+        <img src="https://clooper.com/blog/wp-content/uploads/2024/03/types-of-tourism-1024x576.jpg" alt="Project 3">
+        <h3>Tourism</h3>
+        <p>Tourism is a vast and diverse industry that has been growing steadily over the years. It is a significant contributor to the global economy, and its impact is felt across various sectors.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="contact.html">Mail</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 Sathishkumar R. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript for responsive menu -->
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
+
+    menuToggle.addEventListener('click', () => {
+      navMenu.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>
